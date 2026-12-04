@@ -1,4 +1,4 @@
-# 📱 Google Play Store Apps — Exploratory Data Analysis (EDA)
+# Google Play Store Apps — Exploratory Data Analysis (EDA)
 
 ##  Problem Statement
 With millions of applications competing for user attention on the Google Play Store, developers and product managers face significant challenges in understanding what drives app success, user satisfaction, and high ratings. Raw app store data is often messy, containing inconsistent formatting, missing values, and duplicate entries that obscure meaningful trends. 
